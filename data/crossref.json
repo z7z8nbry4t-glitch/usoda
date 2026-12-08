@@ -1,8 +1,8 @@
 {
  "band_counts": {
-  "agree": 298,
+  "agree": 297,
   "differs": 23,
-  "incomplete_months": 11,
+  "incomplete_months": 12,
   "minor_difference": 58,
   "no_street_data": 6
  },
@@ -156,8 +156,8 @@
     "home_office_total": 18521,
     "home_office_violence": 17124,
     "police_uk_months": 12,
-    "police_uk_total": 17666,
-    "ratio": 0.954,
+    "police_uk_total": 18027,
+    "ratio": 0.973,
     "sexual_share_pct": 7.5
    },
    "2021/22": {
@@ -223,9 +223,9 @@
     "home_office_sexual": 1820,
     "home_office_total": 12605,
     "home_office_violence": 10785,
-    "police_uk_months": 6,
-    "police_uk_total": 6389,
-    "ratio": 0.507,
+    "police_uk_months": 5,
+    "police_uk_total": 5153,
+    "ratio": 0.409,
     "sexual_share_pct": 14.4
    },
    "2018/19": {
@@ -257,8 +257,8 @@
     "home_office_total": 7075,
     "home_office_violence": 6389,
     "police_uk_months": 12,
-    "police_uk_total": 6710,
-    "ratio": 0.948,
+    "police_uk_total": 6638,
+    "ratio": 0.938,
     "sexual_share_pct": 9.7
    },
    "2021/22": {
@@ -268,8 +268,8 @@
     "home_office_total": 12002,
     "home_office_violence": 10375,
     "police_uk_months": 12,
-    "police_uk_total": 11972,
-    "ratio": 0.998,
+    "police_uk_total": 11898,
+    "ratio": 0.991,
     "sexual_share_pct": 13.6
    },
    "2022/23": {
@@ -279,8 +279,8 @@
     "home_office_total": 13647,
     "home_office_violence": 11692,
     "police_uk_months": 12,
-    "police_uk_total": 13610,
-    "ratio": 0.997,
+    "police_uk_total": 13442,
+    "ratio": 0.985,
     "sexual_share_pct": 14.3
    },
    "2023/24": {
@@ -290,8 +290,8 @@
     "home_office_total": 16035,
     "home_office_violence": 13991,
     "police_uk_months": 12,
-    "police_uk_total": 12204,
-    "ratio": 0.761,
+    "police_uk_total": 12786,
+    "ratio": 0.797,
     "sexual_share_pct": 12.7
    },
    "2024/25": {
@@ -492,8 +492,8 @@
     "home_office_total": 39045,
     "home_office_violence": 35366,
     "police_uk_months": 12,
-    "police_uk_total": 35752,
-    "ratio": 0.916,
+    "police_uk_total": 35364,
+    "ratio": 0.906,
     "sexual_share_pct": 9.4
    },
    "2024/25": {
@@ -521,14 +521,14 @@
   },
   "city-of-london": {
    "2017/18": {
-    "agreement": "agree",
+    "agreement": "incomplete_months",
     "home_office_rape": 24,
     "home_office_sexual": 96,
     "home_office_total": 1036,
     "home_office_violence": 940,
-    "police_uk_months": 12,
-    "police_uk_total": 1081,
-    "ratio": 1.043,
+    "police_uk_months": 11,
+    "police_uk_total": 976,
+    "ratio": 0.942,
     "sexual_share_pct": 9.3
    },
    "2018/19": {
@@ -996,9 +996,9 @@
     "home_office_sexual": 5694,
     "home_office_total": 53934,
     "home_office_violence": 48240,
-    "police_uk_months": 6,
-    "police_uk_total": 23973,
-    "ratio": 0.444,
+    "police_uk_months": 5,
+    "police_uk_total": 21721,
+    "ratio": 0.403,
     "sexual_share_pct": 10.6
    },
    "2024/25": {
@@ -1193,14 +1193,14 @@
     "sexual_share_pct": 8.1
    },
    "2023/24": {
-    "agreement": "agree",
+    "agreement": "incomplete_months",
     "home_office_rape": 747,
     "home_office_sexual": 2292,
     "home_office_total": 27320,
     "home_office_violence": 25028,
-    "police_uk_months": 12,
-    "police_uk_total": 27599,
-    "ratio": 1.01,
+    "police_uk_months": 11,
+    "police_uk_total": 25315,
+    "ratio": 0.927,
     "sexual_share_pct": 8.4
    },
    "2024/25": {
@@ -1518,14 +1518,14 @@
     "sexual_share_pct": 9.6
    },
    "2025/26": {
-    "agreement": "incomplete_months",
+    "agreement": "agree",
     "home_office_rape": 720,
     "home_office_sexual": 2254,
     "home_office_total": 20430,
     "home_office_violence": 18176,
-    "police_uk_months": 10,
-    "police_uk_total": 17755,
-    "ratio": 0.869,
+    "police_uk_months": 12,
+    "police_uk_total": 20058,
+    "ratio": 0.982,
     "sexual_share_pct": 11.0
    }
   },
@@ -1638,8 +1638,8 @@
     "home_office_total": 16103,
     "home_office_violence": 14764,
     "police_uk_months": 12,
-    "police_uk_total": 14721,
-    "ratio": 0.914,
+    "police_uk_total": 14631,
+    "ratio": 0.909,
     "sexual_share_pct": 8.3
    },
    "2018/19": {
@@ -2102,14 +2102,14 @@
     "sexual_share_pct": 7.9
    },
    "2023/24": {
-    "agreement": "agree",
+    "agreement": "incomplete_months",
     "home_office_rape": 2073,
     "home_office_sexual": 6231,
     "home_office_total": 77369,
     "home_office_violence": 71138,
-    "police_uk_months": 12,
-    "police_uk_total": 76255,
-    "ratio": 0.986,
+    "police_uk_months": 11,
+    "police_uk_total": 69955,
+    "ratio": 0.904,
     "sexual_share_pct": 8.1
    },
    "2024/25": {
@@ -2176,7 +2176,7 @@
     "home_office_total": 55413,
     "home_office_violence": 51531,
     "police_uk_months": 12,
-    "police_uk_total": 58884,
+    "police_uk_total": 58883,
     "ratio": 1.063,
     "sexual_share_pct": 7.0
    },
@@ -2209,7 +2209,7 @@
     "home_office_total": 59502,
     "home_office_violence": 54589,
     "police_uk_months": 12,
-    "police_uk_total": 60276,
+    "police_uk_total": 60304,
     "ratio": 1.013,
     "sexual_share_pct": 8.3
    },
@@ -2345,8 +2345,8 @@
     "home_office_total": 10479,
     "home_office_violence": 8932,
     "police_uk_months": 12,
-    "police_uk_total": 10510,
-    "ratio": 1.003,
+    "police_uk_total": 10568,
+    "ratio": 1.008,
     "sexual_share_pct": 14.8
    },
    "2018/19": {
@@ -2405,14 +2405,14 @@
     "sexual_share_pct": 9.5
    },
    "2023/24": {
-    "agreement": "incomplete_months",
+    "agreement": "agree",
     "home_office_rape": 947,
     "home_office_sexual": 2426,
     "home_office_total": 25340,
     "home_office_violence": 22914,
-    "police_uk_months": 11,
-    "police_uk_total": 22552,
-    "ratio": 0.89,
+    "police_uk_months": 12,
+    "police_uk_total": 24681,
+    "ratio": 0.974,
     "sexual_share_pct": 9.6
    },
    "2024/25": {
@@ -2910,14 +2910,14 @@
     "sexual_share_pct": 9.8
    },
    "2023/24": {
-    "agreement": "agree",
+    "agreement": "incomplete_months",
     "home_office_rape": 679,
     "home_office_sexual": 2046,
     "home_office_total": 21307,
     "home_office_violence": 19261,
-    "police_uk_months": 12,
-    "police_uk_total": 21902,
-    "ratio": 1.028,
+    "police_uk_months": 11,
+    "police_uk_total": 20023,
+    "ratio": 0.94,
     "sexual_share_pct": 9.6
    },
    "2024/25": {
@@ -3213,14 +3213,14 @@
     "sexual_share_pct": 9.3
    },
    "2023/24": {
-    "agreement": "incomplete_months",
+    "agreement": "agree",
     "home_office_rape": 1343,
     "home_office_sexual": 3554,
     "home_office_total": 38257,
     "home_office_violence": 34703,
-    "police_uk_months": 10,
-    "police_uk_total": 32166,
-    "ratio": 0.841,
+    "police_uk_months": 12,
+    "police_uk_total": 38617,
+    "ratio": 1.009,
     "sexual_share_pct": 9.3
    },
    "2024/25": {
@@ -3456,8 +3456,8 @@
     "home_office_total": 32842,
     "home_office_violence": 29479,
     "police_uk_months": 12,
-    "police_uk_total": 32908,
-    "ratio": 1.002,
+    "police_uk_total": 32930,
+    "ratio": 1.003,
     "sexual_share_pct": 10.2
    },
    "2018/19": {
@@ -3488,9 +3488,9 @@
     "home_office_sexual": 2371,
     "home_office_total": 32065,
     "home_office_violence": 29694,
-    "police_uk_months": 8,
-    "police_uk_total": 19866,
-    "ratio": 0.62,
+    "police_uk_months": 7,
+    "police_uk_total": 16992,
+    "ratio": 0.53,
     "sexual_share_pct": 7.4
    },
    "2021/22": {
@@ -3522,7 +3522,7 @@
     "home_office_total": 41437,
     "home_office_violence": 38062,
     "police_uk_months": 12,
-    "police_uk_total": 41733,
+    "police_uk_total": 41741,
     "ratio": 1.007,
     "sexual_share_pct": 8.1
    },
@@ -4095,7 +4095,7 @@
     "home_office_total": 34690,
     "home_office_violence": 31558,
     "police_uk_months": 12,
-    "police_uk_total": 35151,
+    "police_uk_total": 35147,
     "ratio": 1.013,
     "sexual_share_pct": 9.0
    },
@@ -4459,7 +4459,7 @@
    }
   }
  },
- "generated": "2026-11-05T18:53:18Z",
+ "generated": "2026-12-08T20:40:35Z",
  "licence": "Open Government Licence v3.0",
  "method": "police.uk 'Violence and sexual offences' compared with Home Office 'Violence against the person' plus 'Sexual offences', per force and complete financial year (Apr to Mar). Validation only.",
  "source": "Home Office, Police recorded crime open data tables (Police Force Area), England and Wales",

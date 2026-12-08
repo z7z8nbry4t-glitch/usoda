@@ -1,22 +1,16 @@
 {
  "category": "Violence and sexual offences",
  "category_slug": "violent-crime",
- "generated_at": "2026-11-05T18:52:55Z",
+ "generated_at": "2026-12-08T20:40:16Z",
  "hex": {
   "K": 0.5807029557109398,
   "R": 0.02,
   "min_cell": 3,
   "orientation": "pointy-top"
  },
- "last_successful_ingest": "2026-11-05T18:52:55Z",
- "latest_month": "2026-09",
+ "last_successful_ingest": "2026-12-08T20:40:16Z",
+ "latest_month": "2026-10",
  "months_available": [
-  {
-   "cells": 3364,
-   "month": "2016-10",
-   "records": 108787,
-   "suppressed": 3114
-  },
   {
    "cells": 3340,
    "month": "2016-11",
@@ -74,20 +68,20 @@
   {
    "cells": 3667,
    "month": "2017-08",
-   "records": 126392,
-   "suppressed": 3325
+   "records": 126393,
+   "suppressed": 3326
   },
   {
    "cells": 3608,
    "month": "2017-09",
-   "records": 123401,
-   "suppressed": 3237
+   "records": 123434,
+   "suppressed": 3247
   },
   {
-   "cells": 3720,
+   "cells": 3721,
    "month": "2017-10",
-   "records": 135603,
-   "suppressed": 3207
+   "records": 134218,
+   "suppressed": 3199
   },
   {
    "cells": 3627,
@@ -266,7 +260,7 @@
   {
    "cells": 3883,
    "month": "2020-04",
-   "records": 126546,
+   "records": 126545,
    "suppressed": 3167
   },
   {
@@ -278,32 +272,32 @@
   {
    "cells": 4139,
    "month": "2020-06",
-   "records": 153759,
+   "records": 153755,
    "suppressed": 3217
   },
   {
    "cells": 4236,
    "month": "2020-07",
-   "records": 170711,
+   "records": 170710,
    "suppressed": 3208
   },
   {
    "cells": 4209,
    "month": "2020-08",
-   "records": 170346,
+   "records": 170345,
    "suppressed": 3332
   },
   {
    "cells": 4086,
    "month": "2020-09",
-   "records": 159261,
+   "records": 159259,
    "suppressed": 3352
   },
   {
-   "cells": 4143,
+   "cells": 4064,
    "month": "2020-10",
-   "records": 156573,
-   "suppressed": 3141
+   "records": 153992,
+   "suppressed": 3101
   },
   {
    "cells": 4094,
@@ -378,148 +372,148 @@
    "suppressed": 3286
   },
   {
-   "cells": 4305,
+   "cells": 4304,
    "month": "2021-11",
-   "records": 182914,
-   "suppressed": 3247
+   "records": 182902,
+   "suppressed": 3246
   },
   {
-   "cells": 4256,
+   "cells": 4255,
    "month": "2021-12",
-   "records": 174066,
-   "suppressed": 3278
+   "records": 174046,
+   "suppressed": 3280
   },
   {
    "cells": 4298,
    "month": "2022-01",
-   "records": 175199,
-   "suppressed": 3307
+   "records": 175180,
+   "suppressed": 3305
   },
   {
-   "cells": 4203,
+   "cells": 4201,
    "month": "2022-02",
-   "records": 167421,
-   "suppressed": 3249
+   "records": 167407,
+   "suppressed": 3251
   },
   {
-   "cells": 4348,
+   "cells": 4349,
    "month": "2022-03",
-   "records": 187970,
-   "suppressed": 3417
+   "records": 187961,
+   "suppressed": 3416
   },
   {
-   "cells": 4282,
+   "cells": 4280,
    "month": "2022-04",
-   "records": 177251,
-   "suppressed": 3308
+   "records": 177236,
+   "suppressed": 3313
   },
   {
-   "cells": 4503,
+   "cells": 4502,
    "month": "2022-05",
-   "records": 195668,
-   "suppressed": 3214
+   "records": 195654,
+   "suppressed": 3219
   },
   {
-   "cells": 4448,
+   "cells": 4447,
    "month": "2022-06",
-   "records": 187655,
-   "suppressed": 3390
+   "records": 187639,
+   "suppressed": 3392
   },
   {
    "cells": 4540,
    "month": "2022-07",
-   "records": 195386,
-   "suppressed": 3315
+   "records": 195374,
+   "suppressed": 3314
   },
   {
-   "cells": 4525,
+   "cells": 4526,
    "month": "2022-08",
-   "records": 187694,
-   "suppressed": 3337
+   "records": 187684,
+   "suppressed": 3336
   },
   {
-   "cells": 4399,
+   "cells": 4397,
    "month": "2022-09",
-   "records": 177573,
-   "suppressed": 3306
+   "records": 177554,
+   "suppressed": 3309
   },
   {
    "cells": 4440,
    "month": "2022-10",
-   "records": 183165,
-   "suppressed": 3147
+   "records": 183149,
+   "suppressed": 3149
   },
   {
    "cells": 4127,
    "month": "2022-11",
-   "records": 173324,
-   "suppressed": 3061
+   "records": 173311,
+   "suppressed": 3063
   },
   {
-   "cells": 3998,
+   "cells": 3997,
    "month": "2022-12",
-   "records": 159091,
-   "suppressed": 3039
+   "records": 159080,
+   "suppressed": 3043
   },
   {
    "cells": 4063,
    "month": "2023-01",
-   "records": 169032,
+   "records": 169014,
    "suppressed": 3065
   },
   {
    "cells": 4042,
    "month": "2023-02",
-   "records": 163082,
+   "records": 163062,
    "suppressed": 2934
   },
   {
    "cells": 4208,
    "month": "2023-03",
-   "records": 180631,
-   "suppressed": 2926
+   "records": 180627,
+   "suppressed": 2925
   },
   {
-   "cells": 3967,
+   "cells": 4071,
    "month": "2023-04",
-   "records": 168072,
-   "suppressed": 3016
+   "records": 170182,
+   "suppressed": 3117
   },
   {
    "cells": 4090,
    "month": "2023-05",
-   "records": 180801,
-   "suppressed": 3091
+   "records": 180788,
+   "suppressed": 3090
   },
   {
    "cells": 4200,
    "month": "2023-06",
-   "records": 182422,
+   "records": 182417,
    "suppressed": 3127
   },
   {
-   "cells": 4189,
+   "cells": 4188,
    "month": "2023-07",
-   "records": 176375,
-   "suppressed": 3125
+   "records": 176363,
+   "suppressed": 3126
   },
   {
-   "cells": 3819,
+   "cells": 3881,
    "month": "2023-08",
-   "records": 158823,
-   "suppressed": 2719
+   "records": 161897,
+   "suppressed": 2750
   },
   {
-   "cells": 3894,
+   "cells": 3964,
    "month": "2023-09",
-   "records": 166526,
-   "suppressed": 2866
+   "records": 169838,
+   "suppressed": 2903
   },
   {
-   "cells": 4226,
+   "cells": 3582,
    "month": "2023-10",
-   "records": 174515,
-   "suppressed": 3459
+   "records": 158034,
+   "suppressed": 2695
   },
   {
    "cells": 4148,
@@ -684,108 +678,129 @@
    "suppressed": 3428
   },
   {
-   "cells": 4094,
+   "cells": 4151,
    "month": "2026-02",
-   "records": 154020,
-   "suppressed": 3238
+   "records": 155394,
+   "suppressed": 3283
   },
   {
-   "cells": 4299,
+   "cells": 4347,
    "month": "2026-03",
-   "records": 174328,
-   "suppressed": 3348
+   "records": 175257,
+   "suppressed": 3405
   },
   {
-   "cells": 4175,
+   "cells": 4236,
    "month": "2026-04",
-   "records": 166131,
-   "suppressed": 3413
+   "records": 167588,
+   "suppressed": 3456
   },
   {
-   "cells": 4351,
+   "cells": 4414,
    "month": "2026-05",
-   "records": 181438,
-   "suppressed": 3389
+   "records": 182984,
+   "suppressed": 3425
   },
   {
-   "cells": 4413,
+   "cells": 4476,
    "month": "2026-06",
-   "records": 185711,
-   "suppressed": 3435
+   "records": 187324,
+   "suppressed": 3488
   },
   {
-   "cells": 4575,
+   "cells": 4646,
    "month": "2026-07",
-   "records": 197444,
-   "suppressed": 3368
+   "records": 199252,
+   "suppressed": 3422
   },
   {
-   "cells": 4392,
+   "cells": 4459,
    "month": "2026-08",
-   "records": 177895,
-   "suppressed": 3506
+   "records": 179422,
+   "suppressed": 3565
   },
   {
-   "cells": 4196,
+   "cells": 4328,
    "month": "2026-09",
-   "records": 169055,
-   "suppressed": 3278
+   "records": 172006,
+   "suppressed": 3436
+  },
+  {
+   "cells": 4172,
+   "month": "2026-10",
+   "records": 163267,
+   "suppressed": 3318
   }
  ],
- "previous_latest_month": "2026-08",
+ "previous_latest_month": "2026-09",
  "project": "UK Sexual Offence Density Atlas (USODA)",
  "quality": {
-  "btp_scotland_records_excluded": 3326,
-  "duplicate_rows_dropped": 157950,
+  "btp_scotland_records_excluded": 3305,
+  "duplicate_rows_dropped": 155961,
   "force_gaps": {
    "btp": {
-    "first": "2016-10",
-    "last": "2026-09",
-    "missing_months": 32
+    "first": "2016-11",
+    "last": "2026-10",
+    "missing_months": 33
+   },
+   "city-of-london": {
+    "first": "2017-10",
+    "last": "2017-10",
+    "missing_months": 1
    },
    "cumbria": {
     "first": "2023-08",
-    "last": "2026-09",
-    "missing_months": 2
+    "last": "2023-08",
+    "missing_months": 1
    },
    "devon-and-cornwall": {
     "first": "2022-11",
-    "last": "2023-09",
-    "missing_months": 11
+    "last": "2023-10",
+    "missing_months": 12
    },
-   "gloucestershire": {
-    "first": "2026-02",
-    "last": "2026-09",
-    "missing_months": 8
+   "durham": {
+    "first": "2023-10",
+    "last": "2023-10",
+    "missing_months": 1
    },
    "greater-manchester": {
     "first": "2019-07",
-    "last": "2026-09",
-    "missing_months": 86
+    "last": "2026-10",
+    "missing_months": 87
    },
-   "lincolnshire": {
-    "first": "2023-04",
-    "last": "2023-04",
+   "kent": {
+    "first": "2023-10",
+    "last": "2023-10",
+    "missing_months": 1
+   },
+   "north-yorkshire": {
+    "first": "2023-10",
+    "last": "2023-10",
     "missing_months": 1
    },
    "northern-ireland": {
     "first": "2023-08",
-    "last": "2023-09",
-    "missing_months": 2
+    "last": "2023-10",
+    "missing_months": 3
    },
    "nottinghamshire": {
-    "first": "2023-08",
-    "last": "2023-09",
-    "missing_months": 2
+    "first": "2026-10",
+    "last": "2026-10",
+    "missing_months": 1
+   },
+   "south-wales": {
+    "first": "2026-10",
+    "last": "2026-10",
+    "missing_months": 1
    },
    "staffordshire": {
     "first": "2020-06",
-    "last": "2020-09",
-    "missing_months": 4
+    "last": "2020-10",
+    "missing_months": 5
    }
   },
   "force_location_share_pct": {
-   "avon-and-somerset": 90.4,
+   "avon-and-somerset": 90.5,
    "bedfordshire": 97.6,
    "btp": 96.1,
    "cambridgeshire": 96.9,
@@ -795,11 +810,11 @@
    "cumbria": 100.0,
    "derbyshire": 100.0,
    "devon-and-cornwall": 94.9,
-   "dorset": 96.6,
+   "dorset": 96.7,
    "durham": 100.0,
    "dyfed-powys": 96.4,
    "essex": 99.1,
-   "gloucestershire": 90.7,
+   "gloucestershire": 91.0,
    "greater-manchester": 100.0,
    "gwent": 98.8,
    "hampshire": 100.0,
@@ -813,29 +828,29 @@
    "metropolitan": 98.7,
    "norfolk": 97.5,
    "north-wales": 100.0,
-   "north-yorkshire": 99.6,
+   "north-yorkshire": 99.7,
    "northamptonshire": 99.5,
    "northern-ireland": 98.9,
    "northumbria": 99.6,
    "nottinghamshire": 99.3,
    "south-wales": 98.0,
-   "south-yorkshire": 95.0,
-   "staffordshire": 95.9,
+   "south-yorkshire": 94.9,
+   "staffordshire": 96.0,
    "suffolk": 98.2,
    "surrey": 97.4,
    "sussex": 97.6,
-   "thames-valley": 94.8,
+   "thames-valley": 94.9,
    "warwickshire": 99.1,
    "west-mercia": 97.7,
    "west-midlands": 100.0,
    "west-yorkshire": 97.7,
    "wiltshire": 100.0
   },
-  "force_month_coverage_pct": 97.26,
+  "force_month_coverage_pct": 97.28,
   "forces_seen": 45,
   "location_share_pct": 97.93,
-  "records_in_window": 19238547,
-  "records_with_location": 18839819
+  "records_in_window": 19294034,
+  "records_with_location": 18895526
  },
  "sources": [
   {
@@ -845,49 +860,49 @@
   }
  ],
  "window": {
-  "from": "2016-10",
+  "from": "2016-11",
   "missing_months_in_window": [],
   "months": 120,
   "note": "Full rolling 120-month window.",
   "target_months": 120,
-  "to": "2026-09"
+  "to": "2026-10"
  },
  "windows": {
   "10y": {
-   "cells": 11656,
-   "from": "2016-10",
+   "cells": 11655,
+   "from": "2016-11",
    "months": 120,
-   "records_plotted": 18839382,
+   "records_plotted": 18895089,
    "records_suppressed": 437,
    "requested_months": 120,
-   "to": "2026-09"
+   "to": "2026-10"
   },
   "12m": {
-   "cells": 9306,
-   "from": "2025-10",
+   "cells": 9360,
+   "from": "2025-11",
    "months": 12,
-   "records_plotted": 2038026,
-   "records_suppressed": 2215,
+   "records_plotted": 2041615,
+   "records_suppressed": 2150,
    "requested_months": 12,
-   "to": "2026-09"
+   "to": "2026-10"
   },
   "3y": {
-   "cells": 10828,
-   "from": "2023-10",
+   "cells": 10845,
+   "from": "2023-11",
    "months": 36,
-   "records_plotted": 6082015,
-   "records_suppressed": 963,
+   "records_plotted": 6085626,
+   "records_suppressed": 944,
    "requested_months": 36,
-   "to": "2026-09"
+   "to": "2026-10"
   },
   "5y": {
-   "cells": 11269,
-   "from": "2021-10",
+   "cells": 11265,
+   "from": "2021-11",
    "months": 60,
-   "records_plotted": 10260374,
-   "records_suppressed": 693,
+   "records_plotted": 10242296,
+   "records_suppressed": 700,
    "requested_months": 60,
-   "to": "2026-09"
+   "to": "2026-10"
   }
  }
 }
